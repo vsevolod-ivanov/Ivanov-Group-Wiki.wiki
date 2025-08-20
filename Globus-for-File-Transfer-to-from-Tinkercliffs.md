@@ -2,7 +2,7 @@
 
 Globus is a cloud-based file transfer service that can be connected to [TinkerCliffs](https://www.docs.arc.vt.edu/software/globus.html). To get started, navigate to globus.org, and select the Login option at the top: 
  
-<img width="1920" height="234" alt="Screenshot (141)" src="https://github.com/user-attachments/assets/2d7a1877-289b-44a9-a357-2a10181027b7" />
+<img width="1920" alt="Screenshot (141)" src="https://github.com/user-attachments/assets/2d7a1877-289b-44a9-a357-2a10181027b7" />
 
 Then select "Virginia Polytechnic and State University" and login with your usual credentials: 
 
