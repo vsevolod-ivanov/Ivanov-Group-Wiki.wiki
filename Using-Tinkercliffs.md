@@ -34,6 +34,8 @@ Here `mylocalfile.txt` is the file you want to transfer and once again `<usernam
 
 `$> scp <username>@tinkercliffs1.arc.vt.edu:/home/<username>/FileTransfer/myremotefile.txt .`
 
+If you prefer to use a GUI to manage file transfers, or if you are planning to transfer numerous and/or large files, it may be preferable to use GLOBUS. To set up GLOBUS file transfer, follow the tutorial [here](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Globus-for-File-Transfer-to-from-Tinkercliffs).
+
 # Connecting with Open OnDemand
 
 Open OnDemand is a web portal that provides access to ARC clusters without needing to use SSH or some other client-side installation. It also has a nice GUI for browsing and downloading files. More information can be found here: [ARC OOD](https://www.docs.arc.vt.edu/resources/ood.html)
