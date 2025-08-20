@@ -18,6 +18,22 @@ Once logged in, you should see this:
 
 You are now logged into TinkerCliffs. You can use the usual Unix commands to navigate.
 
+# Transferring Files
+
+To transfer files to/from TinkerCliffs, you can use the `scp` command. It may be helpful to set up a dedicated folder for file transfers in your home directory:
+
+`$> cd ~`
+`$> mkdir FileTransfer`
+
+Now open a separate Terminal or CMD window (different from the one that is logged into TinkerCliffs). Navigate to the folder where you want to transfer files. To transfer a file from your computer to TinkerCliffs:
+
+`$> cd \path\to\my\file\`
+`$> scp mylocalfile.txt <username>@tinkercliffs1.arc.vt.edu:/home/<username>/FileTransfer/`
+
+Here `mylocalfile.txt` is the file you want to transfer and once again `<username>` is your VT ID. To transfer a file from TinkerCliffs to your computer you can instead use:
+
+`$> scp <username>@tinkercliffs1.arc.vt.edu:/home/<username>/FileTransfer/myremotefile.txt .`
+
 # Connecting with Open OnDemand
 
 Open OnDemand is a web portal that provides access to ARC clusters without needing to use SSH or some other client-side installation. It also has a nice GUI for browsing and downloading files. More information can be found here: [ARC OOD](https://www.docs.arc.vt.edu/resources/ood.html)
