@@ -22,4 +22,4 @@ You are now logged into TinkerCliffs. You can use the usual Unix commands to nav
 
 Open OnDemand is a web portal that provides access to ARC clusters without needing to use SSH or some other client-side installation. It also has a nice GUI for browsing and downloading files. More information can be found here: [ARC OOD](https://www.docs.arc.vt.edu/resources/ood.html)
 
-[text](https://ood.arc.vt.edu)
+[https://ood.arc.vt.edu](https://ood.arc.vt.edu)
