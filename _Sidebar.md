@@ -16,8 +16,8 @@
 
 **Opportunities**
 
-* For Graduate Students
-* For Postdocs
-* Local Conferences for Undergraduates
+* [For Graduate Students](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Opportunities-for-Graduate-Students)
+* [For Postdocs](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Opportunities-for-Postdocs)
+* [Local Conferences for Undergraduates](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Undergraduate-Conferences)
 
 
