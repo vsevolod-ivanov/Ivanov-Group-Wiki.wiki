@@ -6,13 +6,19 @@ This tutorial is meant to encourage you to be a bit more independent. Thus, not 
 
 1. Copy the tar gz file "si_test.tgz" from /projects/vtqm/Examples/ folder into your home directory and unzip it with the tar command:  
 
-`$> cp /projects/vtqm/Examples/si_test.tgz  . `
+```
+cp /projects/vtqm/Examples/si_test.tgz . 
+```
 
-`$> tar –zxvf si_test.tgz`                              
+```
+tar –zxvf si_test.tgz
+```                              
 
 2. Use the cd command to go inside the folder you just unzipped "si_test", and the ls command to list the files inside.  
 
-`$> cd si_test/`
+```
+cd si_test/
+```
 
 Inside you will find a job file and the 4 files needed to run an electronic structure calculation of silicon (INCAR, POSCAR, POTCAR, KPOINTS) using the VASP code. Please read about each of these files on the VASP wiki (ex: https://www.vasp.at/wiki/index.php/POTCAR ).
 
