@@ -14,4 +14,10 @@
 
 **Software**
 
+**Opportunities**
+
+* For Graduate Students
+* For Postdocs
+* Local Conferences for Undergraduates
+
 
