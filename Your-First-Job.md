@@ -6,7 +6,9 @@ Before you begin, make sure you can [log into TinkerCliffs](https://github.com/v
 
 **(Method 1).** You can create the file directly using VIM (It may be helpful to do the VIM tutorial first):
 
-`$> vim test_job.sh`
+```
+vim test_job.sh
+```
 
 Press the "i" key and write the following lines:
 
@@ -26,40 +28,66 @@ Now, press the "ESC" key and type ":wq" to save the file.
 
 **(Method 2).**  First, transfer the ["test_job.sh" file](https://virginiatech.sharepoint.com/:u:/r/sites/ResearchGroup790/Shared%20Documents/General/Misc/test_job.sh?csf=1&web=1&e=yOHS18) to the cluster (you'll have to enter your password). You can do this [using Globus](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Globus-for-File-Transfer-to-from-Tinkercliffs) or with the scp command. To use the scp command, open terminal (or cmd), and navigate to the directory (here the Downloads folder is used) where you downloaded the file using the command "cd." Make sure to replace <username> with your own username! 
 
-`$> cd Downloads`
+```
+cd Downloads
+```
 
-`$> scp test_job.sh <username>@tinkercliffs1.arc.vt.edu:/home/<username>/`
+```
+scp test_job.sh <username>@tinkercliffs1.arc.vt.edu:/home/<username>/
+```
 
 Log in, and use the "ls" command to check that the "test_job.sh" file is in your Home directory: 
 
-`$> ssh <username>@tinkercliffs1@arc.vt.edu`
+```
+ssh <username>@tinkercliffs1@arc.vt.edu
+```
 
-`$> ls –al`                                  
+```
+ls –al
+```                                  
 
 **(Method 3).** Alternatively, you can get the file from the group directory on TinkerCliffs: 
 
-`$> cp /projects/vtqm/Examples/test_job.sh . `
+```
+cp /projects/vtqm/Examples/test_job.sh . 
+```
 
-`$> ls  –al`                                
+```
+ls  –al
+```                                
 
 Make a work directory and put the job into it: 
 
-`$> mkdir work`
+```
+mkdir work
+```
 
-`$> mv test_job.sh work`
+```
+mv test_job.sh work
+```
 
-`$> cd work`                                                     
+```
+cd work
+```
 
 Submit the job into the queue so that it runs, and check to see your running jobs: 
 
-`$> sbatch test_job.sh`
+```
+sbatch test_job.sh
+```
 
-`$> squeue --me`
+```
+squeue --me
+```
 
 List the files in the directory, and then see what's inside your output file (you will have to replace ### with the number of the slurm file that will appear in the directory): 
 
-`$> ls`
+```
+ls
+```
 
-`$> cat slurm ###.out`
+```
+cat slurm ###.out
+```
 
 If you see the phrase "The job worked!" then you were successful!
