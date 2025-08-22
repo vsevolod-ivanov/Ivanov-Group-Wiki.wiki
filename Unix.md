@@ -1,8 +1,6 @@
 Here is a nice list of basic Unix commands: https://kb.iu.edu/d/afsk 
 
-**Useful Commands** 
-
-***
+# Useful Commands 
 
 Print a file to the shell:  
 
