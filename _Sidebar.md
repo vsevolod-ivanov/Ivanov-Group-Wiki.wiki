@@ -17,6 +17,7 @@
 
 * [WannierTools](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/WannierTools)
 * [Asymptote](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Asymptote)
+* [VASP](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/VASP)
 
 **Opportunities**
 
