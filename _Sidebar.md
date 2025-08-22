@@ -8,6 +8,7 @@
 **Tutorials**
 
 * [Your First Job](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Your-First-Job)
+* [Your First VASP Run](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Your-First-VASP-Run)
 
 **Software**
 
