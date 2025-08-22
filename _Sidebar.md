@@ -25,4 +25,9 @@
 * [For Postdocs](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Opportunities-for-Postdocs)
 * [Local Conferences for Undergraduates](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Undergraduate-Conferences)
 
+**Theory**
+
+* [Tight-Binding Models](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Tight%E2%80%90Binding-Models)
+* Color-Center Defects
+
 
