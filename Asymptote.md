@@ -12,19 +12,15 @@ Installing asymptote on a Mac is slightly less straightforward. You may follow [
 
 1. Install homebrew (if you have not already). To download it, run the following command: 
 
-```
-$> cd /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
+`$> cd /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 2. Install MacTeX (if you have not already). Installing MacTeX is easy if you use homebrew. Just run 
 
-```
-$> brew install --cask mactex
-```
+`$> brew install --cask mactex`
 
 3. Install asymptote: 
 
-```$> brew install asymptote```
+`$> brew install asymptote`
 
 # Using Asymptote: Hello World 
 
