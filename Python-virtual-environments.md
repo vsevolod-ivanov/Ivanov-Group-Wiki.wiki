@@ -33,12 +33,57 @@ source myenv/bin/activate
 source activate myenv
 ```
 
-### Activation command for Windows (PowerShell)
+Activation command for Windows (PowerShell):
 
+```
 .\myenv\Scripts\Activate.ps1
+```
 
 To know that the activation worked, your terminal prompt will change, and you will see something like (myenv) at the start of the command line. This means Python will now use packages from that environment only.
 
-## Deactivating a virtual environment
+To deactivate a virtual environment, simply type:
 
-Simply type *deactivate* to deactivate the environment. 😎
+```
+deactivate
+```
+
+# Managing Python environments with Conda
+
+Conda is a package and environment manager that lets you easily create isolated Python environments, install packages, and even manage multiple Python versions. 
+
+We like to use *Miniconda*, which is a mini version of Anaconda. Miniconda, unlike the larger Anaconda, just gives us Conda and Python, and lets us install only the packages we need. It helps keep the environments lightweight and more manageable, especially for beginner tasks in the group.
+
+**Downloading Miniconda
+** It’s best to just follow the steps directly on the Anaconda website, [[linked here](https://www.anaconda.com/docs/getting-started/miniconda/install#mac-os)](https://www.anaconda.com/docs/getting-started/miniconda/install#mac-os). If you get stuck, there are lots of helpful resources online (I recommend Reddit 😄), and you can also reach out to another group member for help.
+
+Pro tip: I recommend installing Miniconda in your home directory to avoid confusion and permission issues later. Make sure you keep track of where you install it, regardless, so you can find it easily in the future.
+
+# Creating an environment with Miniconda
+
+1. Navigate to your project directory. 
+2. Use the conda create command, replacing myenv with whatever you want to call your environment and adjusting the Python version if wanted or necessary: 
+
+```
+conda create --name myenv python=3.11
+```
+
+3. Press "y" when prompted to confirm the package installation. 
+
+## Activating an environment with Miniconda
+
+The steps to activate an environment using Miniconda are pretty similar to activating a classic virtual environment, but you’ll notice a couple of differences.
+
+1. Initialize conda. Command: 
+```
+conda init
+```
+2. Restart your terminal or run the command: 
+```
+source ~/.bashrc
+```
+3. Activate your conda environment. Command (replacing *myenv* with whatever your environment is named): 
+```
+conda activate myenv
+```
+
+Again, you’ll know if the activation was successful when your prompt line adds (myenv) to the beginning.
