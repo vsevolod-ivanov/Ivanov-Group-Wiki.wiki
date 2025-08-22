@@ -7,6 +7,8 @@
 
 **Tutorials**
 
+* [Your First Job](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Your-First-Job)
+
 **Software**
 
 
