@@ -36,7 +36,7 @@ Display jobs in a time window:
 
 Here is what a basic job script looks like to run VASP on CPUs: 
 
-`
+```
 #! /bin/bash                                                                     
 #                                                                                
 #SBATCH -t 10:00                                                                 
@@ -55,7 +55,7 @@ if [ $? -ne 0 ]; then
 fi                                                                               
 echo "VASP_TINKERCLIFFS ROME: Normal end of execution."                          
 exit 0
-`
+```
 
 The first line, "#! /bin/bash", denotes that this is a bash script (must be at the start of every bash script file). The subsequent lines starting with # SBATCH communicate various parameters of your job script to Slurm, including the time, the number of nodes, which queue to use, and the account to charge the compute hours to (this is our group account, vtqm). 
 
