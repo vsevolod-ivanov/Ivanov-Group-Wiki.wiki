@@ -8,29 +8,43 @@ Here is a nice tutorial on Slurm and its commands: [https://hpc.lll.gov/banks-jo
 
 To launch your job use the command: 
 
-`$> sbatch my_job.sh`
+```
+sbatch my_job.sh
+```
 
 To monitor how the job is running (this will list all of your jobs and their status): 
 
-`$> squeue –me`
+```
+squeue –me
+```
 
 You can also see all of the jobs currently running on the cluster and in the queue using: 
 
-`$> squeue`
+```
+squeue
+```
 
 Our computing allocation has a certain number of hours allocated per month. To see how much computational time you have used: 
 
-`$> sreport cluster accountutilizationbyuser start=2022-07-01 end=2024-07-14 users=name`
+```
+sreport cluster accountutilizationbyuser start=2022-07-01 end=2024-07-14 users=name
+```
 
 Display information about a completed job:
 
-`$> sacct -l -j <job id>`
+```
+sacct -l -j <job id>
+```
 
-`$> sacct --format="Elapsed" -j <job id>`
+```
+sacct --format="Elapsed" -j <job id>
+```
 
 Display jobs in a time window:
 
-`$> sacct -S mm/dd/yy -E mm/dd/yy`
+```
+sacct -S mm/dd/yy -E mm/dd/yy
+```
 
 # Example Job Scripts 
 
