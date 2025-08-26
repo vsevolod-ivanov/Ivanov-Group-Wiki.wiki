@@ -4,9 +4,8 @@ To ssh into TinkerCliffs, you must be connected to campus wifi, or use a VPN. Th
 
 To connect, open command prompt on windows, or terminal on Mac (and Linux), and enter either of the following two commands: 
 
-```
-ssh <username>@tinkercliffs1.arc.vt.edu
-```
+
+`ssh <username>@tinkercliffs1.arc.vt.edu`
 
 ```
 ssh <username>@tinkercliffs2.arc.vt.edu
