@@ -1,3 +1,5 @@
+_Written by Makena Kaiman ([makenakaiman@vt.edu](mailto:makenakaiman@vt.edu))_
+
 VESTA (Visualization for Electronic and Structural Analysis) is a user-friendly software program designed for visualizing 3D models of materials and crystal structures. It allows us to see the positioning of atoms, how they’re connected, and other important features from simulation data, making it easier to analyze results. (It’s also nice to be able to transform numerical data into a cool picture. 😎) VESTA is a great tool to get used to, and I highly recommend trying it out as early as possible, since it really helps to give beginners a sense of what their data actually represents visually. 
 
 # How to open a VESTA image using VASP output files
