@@ -36,7 +36,7 @@ There are many awards/programs each with their own [eligibility and application 
 
 [**Fulbright Foreign Student Program**](https://foreign.fulbrightonline.org/about/foreign-student-program)
 * Eligibility: [https://foreign.fulbrightonline.org/about/foreign-student-program](https://foreign.fulbrightonline.org/about/foreign-student-program)
-* How to apply: [https://foreign.fulbrightonline.org/apply)(https://foreign.fulbrightonline.org/apply)
+* How to apply: [https://foreign.fulbrightonline.org/apply](https://foreign.fulbrightonline.org/apply)
 
 # Opportunities for All Students
 
@@ -86,9 +86,9 @@ There are many awards/programs each with their own [eligibility and application 
 
 Some opportunities are for people from specific countries, or with specific disabilities. They compiled in the following lists:
 
-[**Caltech:  ** https://gradoffice.caltech.edu/financialsupport/external](https://gradoffice.caltech.edu/financialsupport/external)
+[**Caltech:**   https://gradoffice.caltech.edu/financialsupport/external](https://gradoffice.caltech.edu/financialsupport/external)
 
-[**GWU:  ** https://gradfellowships.gwu.edu/external-fellowships](https://gradfellowships.gwu.edu/external-fellowships)
+[**GWU:**   https://gradfellowships.gwu.edu/external-fellowships](https://gradfellowships.gwu.edu/external-fellowships)
 
 [**NSERCC**](https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/cgrsd-besrd_eng.asp#a3)
  
