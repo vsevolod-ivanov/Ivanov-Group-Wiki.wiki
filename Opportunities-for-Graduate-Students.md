@@ -7,6 +7,7 @@
 [**DOE Computational Science Graduate Fellowship**](https://www.krellinst.org/csgf/how-apply)
 * Eligibility: [https://www.krellinst.org/csgf/about-doe-csgf/eligibility-program-requirements](https://www.krellinst.org/csgf/about-doe-csgf/eligibility-program-requirements)
 * How to apply: [https://www.krellinst.org/csgf/how-apply](https://www.krellinst.org/csgf/how-apply)
+* Online application: [https://www.krellinst.org/csgf/how-apply/apply-now](https://www.krellinst.org/csgf/how-apply/apply-now)
 
 [**National Defense Science and Engineering Graduate Fellowship Program (NDSEG)**](https://ndseg.org/about)
 * Eligibility: [https://ndseg.org/requirements](https://ndseg.org/requirements)
@@ -22,6 +23,11 @@ There are many awards/programs each with their own [eligibility and application 
 [**Hertz Fellowship**](https://www.hertzfoundation.org/hertz-fellowship/apply/)
 * Eligibility: [https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/](https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/)
 * How to apply: [https://fellowship.hertzfoundation.org/apply/](https://fellowship.hertzfoundation.org/apply/)
+
+[**DOE NNSA Stewardship Science Graduate Fellowship**](https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf)
+* Eligibility: [https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/eligibility-program-requirements](https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/eligibility-program-requirements)
+* How to apply: [https://www.krellinst.org/ssgf/how-apply](https://www.krellinst.org/ssgf/how-apply)
+* Online application: [https://www.krellinst.org/nnsassgf/application/](https://www.krellinst.org/nnsassgf/application/)
 
 # Opportunities for Non-US Citizens
 
@@ -50,16 +56,41 @@ There are many awards/programs each with their own [eligibility and application 
 * Eligibility: [https://www.iaea.org/services/key-programmes/iaea-marie-sklodowska-curie-fellowship-programme/information-for-applicants](https://www.iaea.org/services/key-programmes/iaea-marie-sklodowska-curie-fellowship-programme/information-for-applicants)
 * How to apply: [https://iaea.taleo.net/careersection/mscfp/jobsearch.ftl?lang=en](https://iaea.taleo.net/careersection/mscfp/jobsearch.ftl?lang=en)
 
+[**Chateaubriand Fellowship**](https://chateaubriand-fellowship.org/)
+* Eligibility: [https://chateaubriand-fellowship.org/stem-application/](https://chateaubriand-fellowship.org/stem-application/)
+* How to apply: [https://form.jotform.com/212654433523148](https://form.jotform.com/212654433523148)
+
+[**Zonta International Amelia Earheart Fellowship**](https://www.zonta.org/Web/Web/Programs/Education_Home.aspx)
+* Eligibility: [https://www.zonta.org/Web/Programs/Education/Amelia_Earhart_Fellowship](https://www.zonta.org/Web/Programs/Education/Amelia_Earhart_Fellowship)
+* How to apply: [https://zontainternational.awardspring.com/](https://zontainternational.awardspring.com/)
+
+[**Intel PhD Fellowship**]()
+* Eligibility: [https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/phd-fellowship-provisions.pdf](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/phd-fellowship-provisions.pdf)
+
+[**IBM Fellowship Award**](https://research.ibm.com/university/awards/fellowships.html)
+* Eligibility: [https://research.ibm.com/university/awards/fellowships-faq.html](https://research.ibm.com/university/awards/fellowships-faq.html)
+* How to apply (nomination): [https://ibmfellowshipawards.versaic.com/login](https://ibmfellowshipawards.versaic.com/login)
+
+[**Qualcomm Innovation Fellowship**](https://www.qualcomm.com/research/university-relations/innovation-fellowship)
+
+
 # Dissertation Awards
 
 [**CGS Distinguished Dissertation Award**](https://cgsnet.org/about/awards/cgs-proquest-distinguished-dissertation)
 
+[**National Academy of Education Spencer Dissertation Fellowship**](https://naeducation.org/naed-spencer-dissertation-fellowship/)
+
+[**Josephine de Karman Trust Fellowship (CA-specific)**](https://pasadenacf.org/programs/scholarships/josephine-de-karman-trust-fellowship/)
+
 # Lists of other opportunities
 
-There are many opportunities for citizens of specific countries, or with specific disabilities. Many are compiled in the following lists:
+Some opportunities are for people from specific countries, or with specific disabilities. They compiled in the following lists:
 
 [**Caltech:  ** https://gradoffice.caltech.edu/financialsupport/external](https://gradoffice.caltech.edu/financialsupport/external)
+
 [**GWU:  ** https://gradfellowships.gwu.edu/external-fellowships](https://gradfellowships.gwu.edu/external-fellowships)
+
+[**NSERCC**](https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/cgrsd-besrd_eng.asp#a3)
 
 
 [**more**]()
