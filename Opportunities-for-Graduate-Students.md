@@ -91,8 +91,4 @@ Some opportunities are for people from specific countries, or with specific disa
 [**GWU:  ** https://gradfellowships.gwu.edu/external-fellowships](https://gradfellowships.gwu.edu/external-fellowships)
 
 [**NSERCC**](https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/cgrsd-besrd_eng.asp#a3)
-
-
-[**more**]()
-* Eligibility: 
-* How to apply: 
+ 
