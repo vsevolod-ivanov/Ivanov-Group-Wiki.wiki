@@ -16,7 +16,7 @@ Press the "i" key and write the following lines:
 #!/bin/bash
 #SBATCH -J hello-world
 #SBATCH --account=vtqm
-#SBATCH --partition=dev_q
+#SBATCH --partition=normal_q
 #SBATCH --nodes=1 --ntasks-per-node=1 --cpus-per-task=1 # this requests 1 node, 1 core. 
 #SBATCH --time=0-00:10:00 # 10 minutes
 
