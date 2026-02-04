@@ -44,7 +44,7 @@ and change the lines starting with "F90=" and "ARPACK=" to the following:
  
 ```
 F90= mpiifort -fpp -DMPI -fpe3 -O3 -DARPACK -DINTELMKL -diag-disable=10448
-ARPACK=/apps/easybuild/software/tinkercliffs-rome/arpack-ng/3.9.0-foss-2023a/lib/libarpack.so
+ARPACK=/apps/arch/software/arpack-ng/3.9.0-foss-2023a/lib/libarpack.so
 ```
 
 This will make sure that make finds the correct ARPACK and uses the correct Fortran compiler. 
