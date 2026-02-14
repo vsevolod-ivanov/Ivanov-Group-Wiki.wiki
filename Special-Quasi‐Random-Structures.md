@@ -25,4 +25,19 @@ cd atat
 mkdir build
 ```
 
-2. Find the location where the installation is taking place using the `pwd` command. 
+2. Find the location where the installation is taking place using the `pwd` command. Use vim to change the first line of the makefile to point to the location of your build directory `-> BINDIR=/home/path/to/my/directory/username/Code/atat/build/`. Remember to save using `:wq`!
+
+```
+vim makefile
+```
+
+3. Make sure you are in the main folder (.../atat/), run the following commands to install ATAT:
+
+```
+make -j 10
+make install
+```
+
+4. Now that the code is installed, we need to add it to your path. Open your bashrc file with `vim ~/.bashrc` and add the line: `export PATH=/home/path/to/my/directory/username/Code/atat/build:$PATH`. After you have saved and exited, reload bashrc using the command `source ~/.bashrc`.
+
+5. 
