@@ -19,6 +19,7 @@
 * [Asymptote](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Asymptote)
 * [VASP](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/VASP)
 * [VESTA](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/VESTA)
+* [Special-Quasirandom Structures](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Special-Quasi%E2%80%90Random-Structures)
 
 **Opportunities**
 
@@ -27,6 +28,7 @@
 * [Local Conferences for Undergraduates](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Undergraduate-Conferences)
 
 **Theory**
+
 
 * [Tight-Binding Models](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Tight%E2%80%90Binding-Models)
 * Color-Center Defects
