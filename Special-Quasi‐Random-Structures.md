@@ -15,7 +15,7 @@ sudo apt-get upgrade
 sudo apt-get install tcsh make g++
 ```
 
-# Installation 
+# Installing ATAT
 
 1. Download the latest version of ATAT here: [https://axelvandewalle.github.io/www-avdw/atat/](https://axelvandewalle.github.io/www-avdw/atat/).
 
@@ -56,9 +56,22 @@ mcsqs
 
 This should bring up a list of options.
 
+# Installing sqs2poscar
+
+1. Navigate back to the root of your `Code` directory, and run the following commands to download `sqs2poscar`
+
+```
+git clone https://github.com/c-niu/sqs2poscar.git
+```
+```
+cd sqs2poscar
+```
+
+2. Nownano sqs2poscar
+
 # Generating Random Structures
 
-Here as an example, we will generate SQS for a random alloy of FCC iron manganese (FeMn). We will create a 64-atom supercell with ~20% Mn (14 atoms) and ~80% Fe (40 atoms). Make a new directory which contains the file `rndstr.in` containing the structure:
+Here as an example, we will generate SQS for a random alloy of FCC iron manganese (FeMn). We will create a 32-atom supercell with ~20% Mn (7 atoms) and ~80% Fe (25 atoms). Make a new directory which contains the file `rndstr.in` containing the structure:
 
 ```
 1.00000000 0.00000000 0.00000000
@@ -73,4 +86,51 @@ Here as an example, we will generate SQS for a random alloy of FCC iron manganes
 0.50000000 0.00000000 0.50000000 Mn=0.21875, Fe=0.78125
 ```
 
-The first three lines contain the unit cell vectors. It is not necessary to use the exact values of the lattice vectors in nanometers/Angstroms, this will be fixed later. In fact, it is better to use unit vectors since you will soon need to define a cutoff radius for nearest & next-nearest neighbors. 
+The first three lines contain the unit cell vectors. It is not necessary to use the exact values of the lattice vectors in nanometers/Angstroms, this will be fixed later. In fact, it is better to use unit vectors since you will soon need to define a cutoff radius for nearest & next-nearest neighbors. The next three lines is the unit cell in terms of the unit cell vectors. The remaining lines are the positions of the atoms, as well as the concentrations of the atoms at each site. **IMPORTANT!! The concentration of each atom must be an integer when multiplied by the total number of atoms in the supercell we will create!**
+
+You will also need to create the file `sqscell.out` which contains the supercell structure:
+
+```
+1
+2 0 0
+0 2 0
+0 0 2
+```
+
+Here we are creating a 2 x 2 x 2 supercell structure, which will have 8 unit cells. Since each unit cell has 4 atoms, there will be a total of 32 atoms. Now we will use `mcsqs` to generate several different SQS for which we can perform calculations and then average the final results. First, generate the correlations:
+
+```
+corrdump -l=rndstr.in -ro -noe -nop -clus -2=1.1 -3=1.1 -4=1.1
+```
+
+This will compute the 2-atom, 3-atom, and 4-atom correlations up to third-nearest neighbors. Now you can run `mcsqs` to generate randomized structures. Use the `-sd` tag to pass a seed to the random number generator - this way the SQS you get will likely be unique. 
+
+```
+mcsqs -rc -ip=1 -sd=4 &
+```
+```
+mcsqs -rc -ip=2 -sd=127 &
+```
+```
+mcsqs -rc -ip=3 -sd=133 &
+```
+```
+mcsqs -rc -ip=4 -sd=456 &
+```
+
+These calculations will keep running until they are terminated. You can check the progress of all of them simultaneously by checking the `bestcorr#.out` files:
+
+The `Objective_function= ...` line in each file should be the same. If they are not the same, let them run longer. Once you are satisfied that all of the structures have converged, make sure to kill all of the running mcsqs instances using the `jobs` and `kill` commands:
+
+```
+jobs
+```
+```
+kill %1
+```
+
+The `kill %` command should be run once for each mcsqs instance you launched before, with the corresponding number you see from the `jobs` command. 
+
+
+
+
