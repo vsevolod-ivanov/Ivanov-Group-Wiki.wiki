@@ -31,11 +31,14 @@ cd atat
 mkdir build
 ```
 
-2. Find the location where the installation is taking place using the `pwd` command. Use vim to change the first line of the makefile to point to the location of your build directory `-> BINDIR=/home/path/to/my/directory/username/Code/atat/build/`. Remember to save using `:wq`!
+2. Find the location where the installation is taking place using the `pwd` command. Use vim to change the first line of the makefile to point to the location of your build directory. Open the file using `vim makefile` and change the first line to: 
 
 ```
-vim makefile
+BINDIR=/home/path/to/my/directory/username/Code/atat/build/
 ```
+
+Remember to save using `:wq`!
+
 
 3. Make sure you are in the main folder (.../atat/), run the following commands to install ATAT:
 
@@ -46,7 +49,13 @@ make -j 10
 make install
 ```
 
-4. Now that the code is installed, we need to add it to your path. Open your bashrc file with `vim ~/.bashrc` and add the line: `export PATH=/home/path/to/my/directory/username/Code/atat/build:$PATH`. After you have saved and exited, reload bashrc using the command `source ~/.bashrc`.
+4. Now that the code is installed, we need to add it to your path. Open your bashrc file with `vim ~/.bashrc` and add the line: 
+
+```
+export PATH=/home/path/to/my/directory/username/Code/atat/build:$PATH
+``` 
+
+After you have saved and exited, reload bashrc using the command `source ~/.bashrc`.
 
 5. Test your installation by running the command:
 
@@ -67,7 +76,29 @@ git clone https://github.com/c-niu/sqs2poscar.git
 cd sqs2poscar
 ```
 
-2. Nownano sqs2poscar
+2. Now we need to modify the installation. Open the file with `vim sqs2poscar` and add the following two lines to the beginning:
+
+```
+#include <cstring>
+#include <stdlib.h>
+```
+
+Make sure to save with `:wq`
+
+3. Compile sqs2poscar. On Tinkercliffs you may need to load the appropriate module.
+
+```
+c++ ./sqs2poscar.cpp -o ./sqs2poscar
+```
+
+4. Open your bashrc file and add the following line to add sqs2poscar to your path:
+
+```
+export PATH=/home/path/to/my/directory/username/Code/sqs2poscar:$PATH
+```
+
+Remember to save using `:wq`!
+
 
 # Generating Random Structures
 
@@ -129,7 +160,99 @@ jobs
 kill %1
 ```
 
-The `kill %` command should be run once for each mcsqs instance you launched before, with the corresponding number you see from the `jobs` command. 
+The `kill %` command should be run once for each mcsqs instance you launched before, with the corresponding number you see from the `jobs` command. You can now convert the structures to the VASP POSCAR format using `sqs2poscar bestsqs.out`. 
+
+It is possible to automate these steps using scripts. For example, you can run 10 instances of mcsqs at a time using the command:
+
+```
+for i in {1..10}; do (mcsqs -rc -ip="$i" -sd="$i" &); done
+```
+
+Note that you will need to use the `ps` command to find the running processes and kill them each manually, since they won't terminate on their own. Once the SQS are ready, process all of the outputs into POSCAR form:
+
+```
+for i in {1..10}; do sqs2poscar bestsqs$i.out; done
+```
+
+Rename all of the files:
+
+```
+for i in {1..10}; do mv bestsqs$i.out-POSCAR myname_POSCAR$i.vasp; done
+```
+
+You can also replace the lattice parameter inside of each POSCAR file using the `sed` command:
+
+```
+sed -i 's/xxx/3.5/g' myname_POSCAR*.vasp
+```
+
+# VASP calculation details
+
+When running a non-collinear magnetic calculation, you need to set the correct orientation for the spin of each atom. For example, for FeMn, this can be done with the following python script `makeMAGMOM.py` , which generates different magnetic configurations:
+
+```
+import sys
+import numpy as np
+import os
+
+def readPOSCAR(datfile):
+    with open(datfile, 'r') as f: data = f.readlines()
+
+    natom = int(sum([float(x.strip()) for x in data[6].split()] ))
+    lat = np.zeros((3,3))
+    cords = np.zeros((natom,3))
+    for i in range(3): lat[i,:] = [float(x.strip()) for x in data[i+2].split()]
+    for i in range(natom): cords[i,:] = [float(x.strip()) for x in data[i+8].split()]
+
+    return natom, lat, cords
+
+n, gvec, a = readPOSCAR(sys.argv[1])
+m = int(sys.argv[2]) #magtype
+#magtypes: 0 = FF, 1 = 1Q, 2 = 2Q, 3 = 3Q
+
+magtypes = np.array([
+    ["    0.0    0.0    1.0 \ \n","    0.0    0.0    1.0 \ \n","    0.0    0.0    1.0 \ \n","    0.0    0.0    1.0 \ \n"],
+    ["    0.0    0.0    1.0 \ \n","    0.0    0.0   -1.0 \ \n","    0.0    0.0   -1.0 \ \n","    0.0    0.0    1.0 \ \n"],
+    ["    1.0    1.0    0.0 \ \n","    1.0   -1.0    0.0 \ \n","   -1.0    1.0    0.0 \ \n","   -1.0   -1.0    0.0 \ \n"],
+    ["    1.0    1.0    1.0 \ \n","    1.0   -1.0   -1.0 \ \n","   -1.0    1.0   -1.0 \ \n","   -1.0   -1.0    1.0 \ \n"]])
+
+ctypes = np.array([
+    ["0  0  1   ","0  0  1   "," 0  0  1   "," 0  0  1   "],
+    ["0  0  1   ","0  0 -1   "," 0  0 -1   "," 0  0  1   "],
+    ["1  1  0   ","1 -1  0   ","-1  1  0   ","-1 -1  0   "],
+    ["1  1  1   ","1 -1 -1   ","-1  1 -1   ","-1 -1  1   "]])
+
+
+types = np.array([[0.0,0.0,0.0],[0.0,0.5,0.5],[0.5,0.0,0.5],[0.5,0.5,0.0]])
+
+output = "\n\n MAGMOM = \ \n"
+outputC = "M_CONSTR ="
+for i in range(n):
+    xyz = gvec[0,:]*a[i,0]+gvec[1,:]*a[i,1]+gvec[2,:]*a[i,2]
+
+    for j in range(3):
+        while xyz[j] >= 1.0: xyz[j]-=1.0
+
+    atype = 4
+    mindist = 1.0
+    for j in range(4):
+        if mindist > np.linalg.norm(xyz - types[j]):
+            mindist = np.linalg.norm(xyz - types[j])
+            atype = j
+    output += magtypes[m,atype]
+    outputC += ctypes[m,atype]
+
+print(output + "\n\n" + outputC)
+```
+
+This script can be run using the following command, where the last number designates the magnetic phase (0=ferromagnetic, 1=1Q, 2=2Q, 3=3Q):
+
+```
+python makeMAGMOM.py POSCAR 1
+```
+
+
+
 
 
 
