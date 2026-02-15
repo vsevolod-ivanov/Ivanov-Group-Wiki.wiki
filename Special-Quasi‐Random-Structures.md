@@ -10,6 +10,8 @@ You will need tcsh. To install:
 
 ```
 sudo apt-get upgrade
+```
+```
 sudo apt-get install tcsh make g++
 ```
 
@@ -21,7 +23,11 @@ sudo apt-get install tcsh make g++
 
 ```
 tar xvzf atat3_50.tar.gz
+```
+```
 cd atat
+```
+```
 mkdir build
 ```
 
@@ -35,6 +41,8 @@ vim makefile
 
 ```
 make -j 10
+```
+```
 make install
 ```
 
