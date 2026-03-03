@@ -12,6 +12,7 @@
 
 * [Your First Job](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Your-First-Job)
 * [Your First VASP Run](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Your-First-VASP-Run)
+* [Nitrogen Vacancy Calculation](https://github.com/vsevolod-ivanov/Ivanov-Group-Wiki/wiki/Nitrogen%E2%80%90Vacancy-Tutorial)
 
 **Software**
 
