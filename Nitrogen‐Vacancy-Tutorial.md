@@ -195,7 +195,7 @@ Once you have successfully made these changes to the INCAR file you can run the 
 
 Figure 7 
 
-## VESTA Figure Manipulation 
+# VESTA Figure Manipulation 
 
 Going back to Figure 6. We can take some steps to make this look better. Our first goal is to isolate the vacancy instead of looking at the entire crystal and the projection beyond it.
 
@@ -216,7 +216,7 @@ This is where you need to made modifications based on your own judgment so go in
 
 Figure 9 
 
-## Zero-Phonon Line (ZPL) and Transition Dipole Moment (TDM)
+# Zero-Phonon Line (ZPL) and Transition Dipole Moment (TDM)
 
 These are the two properties that we will be focusing on in this tutorial. The zero phonon line is the difference between the ground state and excited state energies and determines the wavelength of the photon that can be absorbed by the material. To calculate this find the final converged energies for both the ground and the excited state. You can find it in the OUTCAR as the free energy in the final iteration or by looking at the end of the slurm output and taking the value in the last E column at the end of the file. Once you have found the value for each state the difference will give you the ZPL in eV. 
 
